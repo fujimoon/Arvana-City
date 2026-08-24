@@ -3,4 +3,4 @@
 
 ## Arvana-City-Web
 [arvana-city-web](https://github.com/fujimoon/arvana-city-web)  
-<img src="Arvana-City/docs/screen_shot.png">
+<img src="docs/screen_shot.png">
